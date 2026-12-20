@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "GreenRoute Farmer Supply Portal",
+  "short_name": "GreenRoute",
+  "description": "Submit and track village fertilizer requirements.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7f1",
+  "theme_color": "#153f2d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
